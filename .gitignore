@@ -1,0 +1,21 @@
+# Private knowledge — never commit memory files
+memory/
+
+# COD review outputs — local only
+cod-reviews/
+
+# Scratch scripts
+scripts/_*
+
+# Environment files with secrets
+*.env
+*.env.local
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/

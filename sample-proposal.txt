@@ -1,0 +1,16 @@
+Add a "dark mode" toggle to the app's settings page.
+
+When the user flips the toggle, the whole UI should switch between light and
+dark themes, and the choice should persist across page reloads (store it in
+localStorage). Default to following the operating system's preference
+(prefers-color-scheme) on first visit.
+
+Questions for the council:
+- Is localStorage the right place to persist this, or should it live with the
+  user's server-side profile?
+- What's the cleanest way to apply the theme without a flash of the wrong
+  colors on page load?
+- Any accessibility or contrast pitfalls to watch for?
+
+(This is the sample proposal that ships with Claude Council. Run it once to see
+all your reviewers respond in parallel, then replace it with your own ideas.)
