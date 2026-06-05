@@ -1,47 +1,30 @@
 # Start Here — Zero to AI Dev Team in 15 Minutes
 
-No experience required. No tools needed yet. Just a browser.
-
-> **Never used a terminal or git, on Windows, or don't have a project yet?**
-> Read [ONBOARDING.md](ONBOARDING.md) first — it's the slower, gentler lifeline
-> that assumes nothing. You can always come back here afterward.
+No experience required. Just a browser and $20/month.
 
 ---
 
-## Step 1: Go to [claude.ai](https://claude.ai)
+## The only 3 steps:
 
-Create a free account if you don't have one. Open a new conversation.
+### 1. Sign up for Claude Pro ($20/month)
+Go to **[claude.ai](https://claude.ai)** → Create account → Upgrade to Pro.
 
-## Step 2: Paste this prompt
-
-Copy and paste this entire block into Claude. It will walk you through everything.
-
----
+### 2. Open a new chat and paste this ONE message:
 
 ```
-I want to set up the "Claude Council" — a system where multiple AI models work as my development team. One AI writes code, others review it before it ships, and they all share a memory system so no session starts from scratch.
+I want to set up the Claude Council — multiple AI models working as my dev team. Help me install Claude Code on my computer and set everything up from this GitHub repo: https://github.com/chriskjrostad/claude-council
 
-I'm starting from zero. Walk me through setting everything up, step by step. Don't assume I know anything about terminals, npm, or AI tools.
+I might not have Node.js, git, or anything installed yet. Don't tell me to figure it out — walk me through every single step. Ask me what operating system I'm on first. Install everything for me. If something fails, fix it before moving on. Treat me like I've never opened a terminal before.
+```
 
-Start by asking me:
-1. What operating system am I on? (Windows, Mac, or Linux)
-2. What am I building? (app, website, SaaS, script, etc.)
-3. Do I have any of these installed already? (Node.js, Claude Code, Gemini CLI, Ollama)
+### 3. Follow along.
+Claude will ask you a few questions, then install everything for you. Takes about 15 minutes. When it's done, you'll have an AI dev team reviewing your code.
 
-Then help me install what I need, in this order:
-1. Node.js (if I don't have it)
-2. Claude Code — this is the lead developer AI that writes code from my terminal
-3. Ollama — a free, local AI that runs on my machine for edge case detection
-4. Gemini CLI — Google's AI that reviews architecture and user experience (optional but recommended)
+---
 
-After everything is installed, help me:
-1. Clone the Claude Council template from GitHub: https://github.com/chriskjrostad/claude-council
-2. Run the setup script: bash scripts/setup-council.sh
-3. It will ask my name and project details — this personalizes the whole system
-4. Run my first Council of Developers review to prove it works, using the
-   included sample: bash scripts/cod-review.sh "$(cat sample-proposal.txt)"
+That's it. Claude handles the rest.
 
-Explain each step like I've never used a terminal before. Show me exactly what to type and what I should see. If something fails, help me fix it before moving on.
+> **Still nervous?** Read [ONBOARDING.md](ONBOARDING.md) — it's a step-by-step guide that explains what a terminal is, what Node.js is, and why you're installing things. You don't need it, but it's there if you want it.
 
 The end goal: I type one command and 4-5 different AI models review my code in parallel, each looking for different problems, and give me a report before I ship anything.
 ```
